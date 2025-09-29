@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Website in Bearbeitung</title>
+  <style>
+    body {
+      background-color: #f4f4f4;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      padding-top: 100px;
+    }
+    img {
+      width: 200px;
+      margin-bottom: 30px;
+    }
+    h1 {
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <img src="logo.png" alt="Logo">
+  <h1>Unsere Website wird gerade überarbeitet</h1>
+  <p>Schau bald wieder vorbei!</p>
+</body>
+</html>
